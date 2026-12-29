@@ -1,0 +1,8 @@
+{%- assign e = include.e %}
+<article class="event" id="{{ e.id }}">
+<p class="event-date"><b>{{ e.day }}</b> {{ e.month }}</p>
+<div><h3>{{ e.title }}</h3>
+{% if e.status == 'past' %}<p class="tag">This event has taken place</p>{% endif %}
+{{ e.body | markdownify }}
+<dl><dt>Location</dt><dd>{{ e.place }}</dd><dt>Date</dt><dd>{{ e.when }}</dd></dl></div>
+</article>

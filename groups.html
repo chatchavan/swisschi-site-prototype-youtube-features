@@ -1,0 +1,17 @@
+---
+layout: page
+title: HCI/UX Research Groups in Switzerland
+permalink: /groups/
+---
+<p class="intro">SIGCHI Swiss Chapter intends to act as an umbrella organization bringing together experts from HCI groups at Swiss universities. In the following, we present a (not complete – so email <a href="mailto:florian.mathis@fhgr.ch">florian.mathis@fhgr.ch</a> for any missing information) list of Swiss UX &amp; HCI groups that have been particularly active in recent years.</p>
+<div class="groups">
+{%- for i in site.data.groups %}
+<section><h2>{{ i.institution | escape }}</h2>
+<ul>
+{%- for g in i.groups %}
+<li><h3>{{ g.name | escape }}</h3>{% if g.text %}<p>{{ g.text | escape }}</p>{% endif %}
+<p><a href="{{ g.url }}">{{ g.url | remove: 'https://' | remove: 'http://' }}</a>{% if g.url2 %}<br><a href="{{ g.url2 }}">{{ g.url2 | remove: 'https://' }}</a>{% endif %}</p></li>
+{%- endfor %}
+</ul></section>
+{%- endfor %}
+</div>

@@ -1,0 +1,74 @@
+- institution: University of Basel
+  groups:
+    - { name: MMI Group, text: "Human-Machine Interaction at the Department of Psychology of the University of Basel, Basel (Klaus Opwis and others)", url: "https://www.mmi-basel.ch/en/" }
+- institution: Bern University of Applied Sciences
+  groups:
+    - { name: HAIS LAB, text: "Human-Centered AI-based Systems (HAIS) Lab, Institut of Digitial Technology Management (Thiemo Wambsganss and others)", url: "https://haislab.github.io/" }
+    - { name: Institut New Work, text: "Institut New Work (Andreas Sonderegger and others)", url: "https://www.bfh.ch/de/forschung/forschungsbereiche/new-work/" }
+- institution: FHGR – University of Applied Sciences of the Grisons
+  groups:
+    - { name: UX & HCI Lab, text: "User Experience & Human-Computer Interaction Lab (Philipp Liebrenz, Florian Mathis, Daniel Klinkhammer and others)", url: "https://blog.fhgr.ch/uxblog/ueber-uns/" }
+- institution: University of Fribourg
+  groups:
+    - { name: Human-IST Institute, text: "Human-IST Institute, University of Fribourg, Fribourg (Denis Lalanne and others)", url: "http://human-ist.unifr.ch/" }
+- institution: HES-SO Fribourg
+  groups:
+    - { name: School of Management Fribourg, text: "Digital Business Center, Maurizio Caon and others", url: "https://www.heg-fr.ch/en/research-and-mandates/center/digital-business-center" }
+- institution: University of St.Gallen
+  groups:
+    - { name: Human-Computer Interaction Lab, text: "Institute of Computer Science, University of St.Gallen, St.Gallen (Johannes Schöning and others)", url: "https://johannesschoening.de/" }
+    - { name: Interaction-and Communication-based Systems, text: "Institute of Computer Science, University of St.Gallen, St.Gallen (Simon Mayer and others)", url: "https://ics.unisg.ch/chair-interactions-mayer/" }
+    - { name: Institute of Information Management, text: "Institute of Information Management, University of St.Gallen, St.Gallen (Jan Marco Leimeister and others)", url: "https://iwi.unisg.ch/lehrstuhl-leimeister/" }
+- institution: University of Italian Switzerland
+  groups:
+    - { name: "LUXIA – Laboratory of User Experience, Interaction & Accessibility", text: "Research Group for User Experience, Interaction and Accessibility at the Faculty of Informatics of the Università della Svizzera italiana (USI) (Monica Landoni and others)", url: "https://luxia.inf.usi.ch/" }
+    - { name: Ubiquitous Computing Research Group, text: "Research Group for Ubiquitous Computing at the Faculty of Informatics of the Università della Svizzera italiana (USI) (Marc Langheinrich and others)", url: "https://uc.inf.usi.ch/" }
+- institution: Idiap Research Institute, Martigny
+  groups:
+    - { name: Social Computing Group, text: "Daniel Gatica-Perez and others", url: "https://www.idiap.ch/en/scientific-research/social-computing/" }
+- institution: OST – Eastern Switzerland University of Applied Sciences
+  groups:
+    - { name: IFS – Institute for Software, text: "Markus Stolze, Frieder Loch, and others", url: "https://www.ost.ch/ifs" }
+    - { name: IPM – Institute for Information and Process Management, text: "Matthias Baldauf and others", url: "https://www.ost.ch/ipm" }
+- institution: FHNW University of Applied Sciences and Arts Northwestern Switzerland
+  groups:
+    - { name: School of Computer Science, text: "Institute of Interactive Technologies, Arzu Çöltekin, Anton Fedosov and others", url: "https://www.fhnw.ch/en/about-fhnw/schools/computer-science/institute-of-interactive-technologies" }
+- institution: EPFL, Lausanne
+  groups:
+    - { name: CHILI Lab, text: "Novel Interfaces for Learning, EPFL, Lausanne (Pierre Dillenbourg and others)", url: "https://chili.epfl.ch/" }
+    - { name: EPFL+ECAL Lab, text: "EPFL+ECAL Lab, Lausanne (Nicolas Henchoz and others)", url: "http://www.epfl-ecal-lab.ch/" }
+    - { name: Human-Computer Interaction Group, text: "HCI Group, EPFL, Lausanne (Pearl Pu and others)", url: "https://hci.epfl.ch/members/pearl/" }
+    - { name: Media and Design Laboratory LDM, text: "Media x Design Laboratory, EPFL, Lausanne (Jeffrey Huang and others)", url: "https://www.epfl.ch/labs/ldm/" }
+- institution: University of Lausanne
+  groups:
+    - { name: Persuasive Technology Lab, text: "University of Lausanne, Lausanne (Mauro Cherubini and others)", url: "http://wp.unil.ch/persuasivelab/" }
+    - { name: Information Security & Privacy Lab, text: "University of Lausanne, Lausanne (Kévin Huguenin and others)", url: "https://people.unil.ch/kevinhuguenin/" }
+- institution: University of Applied Sciences, Rapperswil
+  groups:
+    - { name: UIST Lab, text: "HSR User-Interface Software Technology Lab (UIST-Lab), HSR University of Applied Sciences Rapperswil, (Markus Stolze and others)", url: "https://ifs.hsr.ch/User-Interface-Technologie.12518.0.html" }
+- institution: ETHZ, Zurich
+  groups:
+    - { name: AIT Lab, text: "Advanced Interactive Technologies at the Department of Computer Science of ETH, Zurich (Otmar Hilliges and others)", url: "https://ait.ethz.ch/index.php" }
+    - { name: COG Group, text: "The Cognitive Science Group, ETH, Zürich (Christoph Hölscher and others)", url: "https://cog.ethz.ch/" }
+    - { name: SIP Lab, text: "The Sensing, Interaction & Perception Lab at the Department of Computer Science of ETH, Zürich (Christian Holz and others)", url: "https://siplab.org/" }
+    - { name: IVIA Lab, text: "Interactive Visualization & Intelligence Augmentation Lab (Menna El-Assady and others)", url: "https://ivia.ethz.ch/" }
+    - { name: PEACH, text: "Programming, Education, and Computer-Human Interaction Lab at the Department of Computer Science of ETH, Zürich (April Wang and others)", url: "https://aprilwang.me/" }
+    - { name: Geogaze Lab, text: "Gaze-Based Geographic HCI (Peter Kiefer und Martin Raubal and others)", url: "https://geogaze.ethz.ch/" }
+    - { name: "Security, Privacy, and Society", text: "Security, Privacy, and Society (Verena Zimmermann and others)", url: "https://spg.ethz.ch/" }
+- institution: University of Zurich
+  groups:
+    - { name: People and Computing Lab, text: "Elaine M. Huang and others", url: "https://www.ifi.uzh.ch/en/zpac/people.html" }
+    - { name: Human Aspects of Software Engineering Lab, text: "Thomas Fritz and others", url: "https://hasel.dev/" }
+- institution: University of Neuchâtel
+  groups:
+    - { name: Information Management Institute, text: "IMI, UniNE, Neuchâtel (Adrian Holzer and others)", url: "https://www.unine.ch/imi/en/home/equipe/adrian-holzer.html" }
+- institution: HES-SO Valais/Wallis
+  groups:
+    - { name: HUCO – Human-Centered Computing Lab, text: "Institute of Information Systems, HES-SO Valais/Wallis (Florian Evéquoz, Jakub Mlynar and others)", url: "https://www.hevs.ch/en/applied-research/research-institute-informatics/huco-9167" }
+- institution: Hochschule Luzern
+  groups:
+    - { name: Immersive Realities Research Lab, url: "https://www.hslu.ch/en/lucerne-school-of-information-technology/research/immersive-realities/" }
+- institution: ZHAW School of Management and Law
+  groups:
+    - { name: "Human Factors in Security & Privacy", text: "Institute of Business Information Systems, Nico Ebert", url: "https://www.zhaw.ch/en/about-us/person/ebet/" }
+    - { name: Mixed Reality, text: "Institute of Business Information Systems, Thomas Keller und Elke Brucker-Kley", url: "https://www.zhaw.ch/en/about-us/person/kell/", url2: "https://www.zhaw.ch/de/ueber-uns/person/brck/" }

@@ -1,0 +1,78 @@
+name: Submit a paper video
+description: For authors in Swiss HCI groups. Send the YouTube address of a video about your paper.
+title: "[Video] "
+labels: ["video"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your video with SwissCHI. A board member checks each submission before it appears on the Videos page.
+
+        This form is public. Please don't enter private contact details.
+  - type: input
+    id: youtube_url
+    attributes:
+      label: YouTube address of the video
+      description: The video must be public or unlisted, and embedding must be allowed.
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: input
+    id: title
+    attributes:
+      label: Title of the paper
+    validations:
+      required: true
+  - type: textarea
+    id: authors
+    attributes:
+      label: Authors
+      description: All authors, in the order of the paper, separated by commas.
+    validations:
+      required: true
+  - type: input
+    id: institutions
+    attributes:
+      label: Swiss institutions of the authors
+      description: The university and, if you like, the group.
+      placeholder: University of Fribourg, Human-IST Institute
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Conference or journal
+      placeholder: CHI, UIST, CSCW, TOCHI
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Year of publication
+      description: The page shows papers from the last 3 years.
+      placeholder: "2026"
+    validations:
+      required: true
+  - type: input
+    id: doi
+    attributes:
+      label: DOI
+      description: Leave empty if the paper has no DOI yet.
+      placeholder: 10.1145/...
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else the board should know
+    validations:
+      required: false
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Please confirm
+      options:
+        - label: I am an author of this paper, or I submit the video with the authors' agreement.
+          required: true
+        - label: SwissCHI may embed the video on its website.
+          required: true

@@ -1,0 +1,18 @@
+title: SwissCHI
+description: The Swiss ACM SIGCHI chapter, the portal to HCI research in Switzerland
+baseurl: /swisschi-site-prototype-youtube-features
+repository: chatchavan/swisschi-site-prototype-youtube-features
+lang: en
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+collections:
+  news:
+    output: false
+exclude:
+  - README.md
+  - LICENSE
+defaults:
+  - scope: { path: "", type: pages }
+    values: { layout: page }

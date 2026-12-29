@@ -1,0 +1,19 @@
+{%- comment -%} One video: include.video (entry of _data/videos.yml), include.level (heading level), include.hide {%- endcomment -%}
+{%- assign v = include.video -%}
+{%- assign m = v.motif | default: 'plain' -%}
+{%- capture watch -%}https://www.youtube.com/watch?v={{ v.youtube_id }}{%- endcapture -%}
+<article class="video"{% if include.hide %} hidden{% endif %}>
+  <div class="screen">
+    <a class="poster poster-{{ m }}" href="{{ watch }}" data-video="{{ v.youtube_id }}" data-title="{{ v.title | escape }}">
+      {% include motifs/{{ m }}.svg %}
+      <span class="poster-title">{{ v.poster_title | default: v.title | escape }}</span>
+      <span class="play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15l13-7.5z"/></svg><span class="play-label">Open YouTube</span></span>
+    </a>
+  </div>
+  <div class="facts">
+    <h{{ include.level }}>{{ v.title | escape }}</h{{ include.level }}>
+    <p class="inst">{{ v.institutions | escape }}</p>
+    <p class="authors">{{ v.authors | escape }}</p>
+    <p class="links"><span>{{ v.venue | escape }} {{ v.year }}</span>{% if v.doi %} <a href="https://doi.org/{{ v.doi }}">Read the paper<span class="vh">: {{ v.title | escape }}</span></a>{% endif %} <a href="{{ watch }}">Open on YouTube<span class="vh">: {{ v.title | escape }}</span></a></p>
+  </div>
+</article>

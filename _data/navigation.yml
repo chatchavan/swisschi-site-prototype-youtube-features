@@ -1,0 +1,7 @@
+- { title: Home, url: / }
+- { title: Videos, url: /videos/ }
+- { title: Groups, url: /groups/ }
+- { title: "News & Events", url: /news/ }
+- { title: Chapter, url: /chapter/ }
+- { title: Mailing lists, url: /mailinglists/ }
+- { title: Resources, url: /resources/ }

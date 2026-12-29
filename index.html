@@ -1,0 +1,65 @@
+---
+layout: default
+title: Welcome
+---
+<section class="stage" aria-labelledby="hero-title">
+  <div class="wrap stage-in">
+    <div class="stage-text">
+      <h1 id="hero-title">Welcome to SwissCHI–the Portal to HCI Research in Switzerland!</h1>
+      <p class="stage-links"><a class="btn" href="{{ '/videos/' | relative_url }}">See all {{ site.data.videos | size }} videos</a>
+      <button class="btn btn-line" type="button" data-next hidden>Show another paper</button></p>
+      <p class="note">YouTube is contacted only when you press play.</p>
+    </div>
+    <div class="featured" data-featured aria-label="Featured paper video" role="group">
+      {%- for v in site.data.videos %}
+      {%- if forloop.first %}{% include video.html video=v level=2 %}{% else %}{% include video.html video=v level=2 hide=true %}{% endif %}
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{% assign ev = site.data.events | where: "status", "upcoming" | first %}
+{% if ev %}
+<section class="next">
+  <a class="wrap next-in" href="{{ '/news/' | relative_url }}#{{ ev.id }}">
+    <span class="next-date"><b>{{ ev.day }}</b> {{ ev.month }}</span>
+    <span class="next-text"><strong>{{ ev.title }}</strong> <span>{{ ev.place }}</span></span>
+  </a>
+</section>
+{% endif %}
+
+<section class="wrap about">
+  <div class="about-main prose">
+    <h2>SwissCHI</h2>
+    <p class="big">SwissCHI aims at bringing the existing scholar capitals together from the research groups and institutes in Switzerland, from the departments of computer science, psychology, art, and design to ultimately enhance the global standing of HCI research in Switzerland to a pioneering level. This will be accomplished by making accessible information surrounding the academic activities of the relevant groups as well as creating occasions for social interaction and exchange of expertise and experiences.</p>
+    <p><a href="{{ '/groups/' | relative_url }}">HCI/UX Research Groups in Switzerland</a></p>
+  </div>
+  <figure>
+    <img src="{{ '/assets/img/chi-2026.jpg' | relative_url }}" width="1600" height="1200" loading="lazy" alt="Large group of SwissCHI members around big CHI letters in the conference centre in Barcelona">
+    <figcaption>SwissCHI members at CHI 2026 in Barcelona</figcaption>
+  </figure>
+</section>
+
+<section class="latest">
+  <div class="wrap">
+    <h2>News</h2>
+    <ul class="latest-list">
+      {%- for n in site.news limit:3 %}
+      <li><a href="{{ '/news/' | relative_url }}#{{ n.anchor }}"><img src="{{ '/assets/img/' | append: n.images[0].file | relative_url }}" alt="" loading="lazy"><span>{{ n.title }}</span></a></li>
+      {%- endfor %}
+    </ul>
+    <p><a href="{{ '/news/' | relative_url }}">All news and events</a></p>
+  </div>
+</section>
+
+<section class="wrap quotes prose">
+  <div>
+    <h2>Human-Computer Interaction Research</h2>
+    <blockquote><p>“HCI manages innovation to ensure that human values and human priorities are advanced, and not diminished through new technology. This is what created HCI; this is what led HCI onto and then off the desktop; it will continue to lead HCI to new regions of technology-mediated human possibility.”</p><footer>John M. Carroll</footer></blockquote>
+    <blockquote><p>“Human-Computer Interaction (HCI) is a multidisciplinary field of study focusing on the design of computer technology and, in particular, the interaction between humans (the users) and computers. While initially concerned with computers, HCI has since expanded to cover almost all forms of information technology design.”</p><footer>Source: <a href="https://www.interaction-design.org/literature/topics/human-computer-interaction?page=2">Interaction Design Foundation</a></footer></blockquote>
+  </div>
+  <div>
+    <h2>ACM SIGCHI</h2>
+    <blockquote><p>“SIGCHI Chapters are collections of people that are associated with SIGCHI who share a common location. Chapters are always geographical but may have a specific topic of emphasis. Similar to SIGCHI communities, chapters are groups of people, who, by banding together, can speak with a common voice within SIGCHI; can more effectively organize the activities that are of interest to them; and can obtain services that support their activities.”</p><footer>Source: <a href="https://sigchi.org/get-involved/local-chapters/">Local SIGCHI Chapters</a></footer></blockquote>
+  </div>
+</section>

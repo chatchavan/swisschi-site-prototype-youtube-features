@@ -1,0 +1,30 @@
+# Status is set by hand: change "upcoming" to "past" after the event.
+- title: ACM SIGCHI SwissCHI Winter Meeting 2027 in Basel
+  id: winter-meeting-2027
+  status: upcoming
+  day: "17"
+  month: February 2027
+  date: 2027-02-17
+  short: The next ACM SIGCHI SwissCHI Winter Meeting will take place on Wednesday, 17 February 2027, at the new FHNW Campus Dreispitz in Basel.
+  place: FHNW Campus Dreispitz, Dornacherstrasse 394, 4053 Basel
+  when: Wednesday, 17 February 2027
+  body: |
+    The next **ACM SIGCHI SwissCHI Winter Meeting** will take place on **Wednesday, 17 February 2027**, at the new **FHNW Campus Dreispitz in Basel**.
+
+    The winter meeting will offer an opportunity to reconnect with the Swiss HCI community, exchange ideas, discuss current developments in our field, and explore new research and industry collaborations.
+
+    The new FHNW Campus Dreispitz, home to the FHNW School of Computer Science, will provide the setting for this year’s meeting: <https://www.fhnw.ch/en/about-fhnw/locations/basel/dreispitz>
+
+    **More information about the programme and registration will follow.**
+- title: Online Workshop
+  id: online-workshop-2026
+  status: past
+  day: "16"
+  month: December 2026
+  date: 2026-12-16
+  place: Online via Zoom
+  when: Wednesday, 16 December 2026, 11:00–12:00 CET
+  body: |
+    **How does HCI research make its way into the tools people use every day?**
+
+    Join SwissCHI for an online panel on Translating HCI Research into Real-World Impact. Dr. Dan Russell will share lessons from his work at Google, from innovations in search to human-centered AI. Prof Anton Fedosov and Dr. Simon Ruffieux will discuss what it takes to put HCI research into practice in Switzerland. We’ll close with an audience Q&A.

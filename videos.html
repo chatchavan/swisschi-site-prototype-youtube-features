@@ -1,0 +1,35 @@
+---
+layout: default
+title: Videos
+permalink: /videos/
+description: Videos of recent papers by HCI groups in Switzerland
+---
+<div class="page-head"><div class="wrap">
+  <h1>Videos</h1>
+  <p>Videos of papers that HCI groups in Switzerland published in the last 3 years. This selection comes from the ACM SIGCHI channel on YouTube.</p>
+</div></div>
+<div class="wrap">
+  <div class="tools">
+    <p>Nothing is loaded from YouTube until you press play. Prefer YouTube itself? Each video has a plain link.</p>
+    <button class="btn btn-line" type="button" data-shuffle hidden>Shuffle the videos</button>
+    <p class="vh" role="status" data-status></p>
+  </div>
+  <div class="videos" data-videos>
+    {%- for v in site.data.videos %}
+    {% include video.html video=v level=2 %}
+    {%- endfor %}
+  </div>
+</div>
+<section class="submit" id="submit">
+  <div class="wrap submit-in">
+    <div>
+      <h2>Is there a video of your paper?</h2>
+      <p>If you work in an HCI group in Switzerland and your paper came out in the last 3 years, send us its YouTube address. A board member checks it and adds it to this page.</p>
+    </div>
+    <div>
+      <a class="btn" href="https://github.com/{{ site.repository }}/issues/new?template=submit-video.yml">Submit your video</a>
+      <p>The form is on GitHub, so you need a GitHub account. Your submission is public.</p>
+    </div>
+  </div>
+</section>
+<p class="wrap more">For all papers, not only those with a video, see <a href="https://swisschi.github.io/">Swiss contributions by conference</a>.</p>

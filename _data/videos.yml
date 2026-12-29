@@ -1,0 +1,80 @@
+# Videos shown on the Videos page and on the home page.
+#
+# To add one: copy an entry, change the values, commit. Nothing else is needed.
+#   youtube_id    the part after "watch?v=" in the YouTube address (keep the quotes)
+#   poster_title  short title drawn on the poster (optional, defaults to title)
+#   motif         drawing on the poster: haptics, fashion, number, interface, player
+#                 (optional; without it the poster gets a neutral drawing)
+#   sources       where the facts below were confirmed. Not shown on the site.
+#
+# The five entries were checked on 29 December 2026. For each one, YouTube's oEmbed
+# service returned the paper's title and the channel "ACM SIGCHI", and the Crossref record of
+# the DOI gave the authors, their affiliations and the publication date.
+
+- youtube_id: "cHhRovNQi7E"
+  title: "Preference-Guided Multi-Objective UI Adaptation"
+  authors: Yao Song, Christoph Gebhardt, Yi-Chi Liao, Christian Holz
+  institutions: ETH Zurich
+  venue: UIST
+  year: 2025
+  doi: 10.1145/3746059.3747645
+  motif: interface
+  sources:
+    video: "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=cHhRovNQi7E&format=json"
+    paper: https://api.crossref.org/works/10.1145%2F3746059.3747645
+    confirmed: Title and channel match. All four authors at ETH Zürich. Published 27 September 2025. Also checked against https://arxiv.org/html/2509.18960v1
+
+- youtube_id: "1uVoBhtnhMw"
+  title: "Exploring Mobile Devices as Haptic Interfaces for Mixed Reality"
+  authors: Carolin Stellmacher, Florian Mathis, Yannick Weiss, Meagan B. Loerakker, Nadine Wagener, Johannes Schöning
+  institutions: University of St.Gallen
+  venue: CHI
+  year: 2024
+  doi: 10.1145/3613904.3642176
+  motif: haptics
+  sources:
+    video: "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=1uVoBhtnhMw&format=json"
+    paper: "https://api.crossref.org/works?query.bibliographic=Exploring+Mobile+Devices+as+Haptic+Interfaces+for+Mixed+Reality&filter=prefix:10.1145&rows=2"
+    confirmed: Title and channel match. Florian Mathis and Johannes Schöning at the University of St.Gallen. Published 11 May 2024. Also in the chapter's own CHI 2024 list.
+
+- youtube_id: "b81npVsowzI"
+  title: "Fashioning Creative Expertise with Generative AI: Graphical Interfaces for Design Space Exploration Better Support Ideation Than Text Prompts"
+  poster_title: Fashioning Creative Expertise with Generative AI
+  authors: Richard Lee Davis, Thiemo Wambsganss, Wei Jiang, Kevin Gonyop Kim, Tanja Käser, Pierre Dillenbourg
+  institutions: EPFL, Bern University of Applied Sciences, ETH Zurich
+  venue: CHI
+  year: 2024
+  doi: 10.1145/3613904.3642908
+  motif: fashion
+  sources:
+    video: "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=b81npVsowzI&format=json"
+    paper: https://api.crossref.org/works/10.1145%2F3613904.3642908
+    confirmed: Title (cut off by YouTube at "Explorat...") and channel match. All six authors at EPFL, BFH or ETH Zurich. Published 11 May 2024. DOI also in EPFL's Infoscience repository. Also in the chapter's own CHI 2024 list.
+
+- youtube_id: "s-s1aRhIxvM"
+  title: "“I Don’t Want to Become a Number”: Examining Different Stakeholder Perspectives on a Video-Based Monitoring System for Senior Care with Inherent Privacy Protection (by Design)"
+  poster_title: "“I Don’t Want to Become a Number”"
+  authors: Tamara Mujirishvili, Anton Fedosov, Kooshan Hashemifard, Pau Climent-Pérez, Francisco Florez-Revuelta
+  institutions: FHNW University of Applied Sciences and Arts Northwestern Switzerland
+  venue: CHI
+  year: 2024
+  doi: 10.1145/3613904.3642164
+  motif: number
+  sources:
+    video: "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=s-s1aRhIxvM&format=json"
+    paper: "https://api.crossref.org/works?query.bibliographic=I+Don't+Want+to+Become+a+Number+Stakeholder+Perspectives+Video-Based+Monitoring+System+Senior+Care&filter=prefix:10.1145&rows=2"
+    confirmed: Title (cut off by YouTube at "Video-Based...") and channel match. Anton Fedosov at FHNW, the other authors at the University of Alicante. Published 11 May 2024. Also in the chapter's own CHI 2024 list.
+
+- youtube_id: "B8izuvNUmaA"
+  title: "Independent Validation of the Player Experience Inventory: Findings from a Large Set of Video Game Players"
+  poster_title: Independent Validation of the Player Experience Inventory
+  authors: Sebastian A. C. Perrig, Nicolas Scharowski, Florian Brühlmann, Nick von Felten, Klaus Opwis, Lena Fanya Aeschbach
+  institutions: University of Basel
+  venue: CHI
+  year: 2024
+  doi: 10.1145/3613904.3642270
+  motif: player
+  sources:
+    video: "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=B8izuvNUmaA&format=json"
+    paper: "https://api.crossref.org/works?query.bibliographic=Independent+Validation+of+the+Player+Experience+Inventory+Perrig&filter=prefix:10.1145&rows=1"
+    confirmed: Title (cut off by YouTube at "Video Gam...") and channel match. All six authors at the University of Basel. Published 11 May 2024. Also in the chapter's own CHI 2024 list.
