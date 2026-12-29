@@ -9,6 +9,8 @@
   }
 
   function play(poster) {
+    // Swapping one player for another must not move the page
+    var top = poster.getBoundingClientRect().top;
     stop();
     var frame = document.createElement('iframe');
     frame.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(poster.dataset.video) + '?autoplay=1&rel=0';
@@ -18,7 +20,8 @@
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
     poster.replaceWith(frame);
     current = { frame: frame, poster: poster };
-    frame.focus();
+    frame.focus({ preventScroll: true });
+    window.scrollBy({ top: frame.getBoundingClientRect().top - top, behavior: 'instant' });
   }
 
   // Without JavaScript the posters are links to YouTube. Turn them into play buttons.

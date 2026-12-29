@@ -190,3 +190,6 @@ th, td { text-align: left; vertical-align: top; padding: .55rem 1rem .55rem 0; b
   .papers td { display: block; width: auto; border: 0; padding: .1rem 0; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+/* Keeps the page still when a poster is swapped for a player */
+[data-videos], [data-featured] { overflow-anchor: none; }
