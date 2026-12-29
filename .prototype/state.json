@@ -1,0 +1,10 @@
+{
+  "h1": "YouTube Features",
+  "lines": [
+    "- Add a page listing YouTube video of random papers published in the last 3 years from HCI groups in Switzerland. Source of info: https://swisschi.github.io/.",
+    "- Prototype with 5 videos embeds.",
+    "- For prototyping, take some videos from the official ACM SIGCHI Channel <https://www.youtube.com/@sigchi/> (It’s playlist is usually organized by conference).",
+    "- Also create a Github Issue template for paper authors to submit their video URL"
+  ],
+  "comments": {}
+}
